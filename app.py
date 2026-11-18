@@ -326,6 +326,16 @@ def _rentcast_property_type(d):
         return "MultiFamily"
     return "SingleFamily"
 
+# RENTCAST KILL SWITCH (2026-11-18): RentCast's free Developer plan bills
+# $0.20 per request past 50/mo — the site burned the quota and was charged
+# $24 in overage, because the file cache does not survive Render restarts
+# (ephemeral filesystem) and the code never stops retrying once quota is
+# gone. API calls stay OFF until a persistent (Firestore-backed) cache +
+# a monthly cap + exhaustion handling land. Flip to True only then.
+# Manual rentLow/rentHigh overrides (set in DispoHub) are unaffected —
+# they never call RentCast.
+RENTCAST_ENABLED = False
+
 def get_rent_estimate(d):
     """(rent, low, high) via RentCast long-term AVM, cached 30 days. All None on any failure."""
     if _is_land_only(d):
@@ -343,6 +353,9 @@ def get_rent_estimate(d):
         if o_low > o_high:
             o_low, o_high = o_high, o_low
         return ((o_low + o_high) // 2, o_low, o_high)
+    if not RENTCAST_ENABLED:
+        # Kill switch (2026-11-18): no RentCast API calls at all.
+        return (None, None, None)
     key = d.get("_id") or d.get("slug") or ""
     now = time.time()
     hit = _RENT_CACHE.get(key)

@@ -91,8 +91,10 @@ check("GET /og-image/63SVillaRd PNG", r.status_code == 200 and r.content_type ==
 r = client.get("/api/deal/no-such-deal-xyz")
 check("GET /api/deal/no-such-deal-xyz 404", r.status_code == 404, f"got {r.status_code}")
 r = client.get("/no-such-deal-xyz")
-check("GET /no-such-deal-xyz renders (client shows not-found)",
-      r.status_code == 200 and b"deal-root" in r.data, f"got {r.status_code}")
+# Soft-404 fix: unknown slugs return a real 404 now (was 200 + client-side
+# "not found"). Updated 2026-11-18 — the old expectation contradicted it.
+check("GET /no-such-deal-xyz 404 (soft-404 fix)",
+      r.status_code == 404, f"got {r.status_code}")
 
 print()
 if failures:
