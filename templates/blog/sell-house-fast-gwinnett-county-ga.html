@@ -64,6 +64,12 @@
     .cream-bg { background: var(--cream); }
     .callout { background: var(--white); border-left: 4px solid var(--gold); padding: 22px 26px; border-radius: 0 8px 8px 0; margin: 28px 0; box-shadow: 0 4px 20px rgba(0,0,0,0.05); }
     .callout p { margin: 0; font-weight: 500; color: #374151; }
+    .process-timeline { margin-top: 8px; }
+    .process-step { display: flex; gap: 20px; padding: 20px 0; border-bottom: 1px solid var(--border); }
+    .process-step:last-child { border-bottom: none; }
+    .process-num { flex-shrink: 0; width: 44px; height: 44px; border-radius: 50%; background: var(--gold-accessible); color: var(--white); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 1.05rem; }
+    .process-step-body h3 { font-weight: 700; color: var(--navy); margin: 0 0 4px; font-size: 0.97rem; }
+    .process-step-body p { color: #374151; font-size: 0.92rem; line-height: 1.65; margin: 0; }
     .stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
     .stat-card { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); border-radius: 12px; padding: 24px 20px; text-align: center; }
     .stat-num { font-family: "Playfair Display", serif; font-size: 2rem; font-weight: 900; color: var(--gold-light); line-height: 1; }
@@ -322,6 +328,19 @@
   <div class="meta">By Luca Rebuffi &ndash; Royal Groups Realty &nbsp;&middot;&nbsp; November 2026 &nbsp;&middot;&nbsp; 12 min read</div>
 </div>
 
+<section class="section" style="padding:0;">
+  <div style="background: var(--navy); padding: 48px 24px;">
+    <div style="max-width: 900px; margin: 0 auto;">
+      <div class="stats-grid">
+        <div class="stat-card"><div class="stat-num">24hr</div><div class="stat-label">Cash Offer</div></div>
+        <div class="stat-card"><div class="stat-num">7&ndash;28</div><div class="stat-label">Days to Close</div></div>
+        <div class="stat-card"><div class="stat-num">$0</div><div class="stat-label">Fees or Commissions</div></div>
+        <div class="stat-card"><div class="stat-num">250+</div><div class="stat-label">Closings</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="section-inner prose">
     <div class="section-label">The Reality</div>
@@ -329,7 +348,8 @@
     <p>Gwinnett County is one of the largest and most diverse housing markets in Georgia. Lawrenceville, Duluth, Norcross, Snellville, Buford, Suwanee, Peachtree Corners, Lilburn, Dacula, Grayson, Loganville, and Sugar Hill all sit inside the same county lines, but they do not behave like one market. A renovated home near a top-rated school cluster can draw multiple offers in a weekend. A dated home two miles away, with an original roof, an aging HVAC system, and a kitchen from another decade, can sit for months while buyers scroll past it.</p>
     <p>That split is the part most sellers are not told about. The headline numbers for Gwinnett describe the homes that are ready to sell. They say very little about the homes that need work, the homes inherited after a parent passes, the homes with tenants still inside, or the homes where the owner is already behind on payments and working against a deadline. Those homes are not competing with the renovated house down the street. They are competing with every buyer&rsquo;s repair budget, every lender&rsquo;s condition requirements, and every inspector&rsquo;s report.</p>
     <p>If you need to sell a house fast in Gwinnett County, the honest question is not how strong the market is. The honest question is what your specific house, in its specific condition, on your specific timeline, will actually require to reach a closing table. For a growing number of Gwinnett homeowners, the answer is a direct cash sale: no repairs, no showings, no financing contingency, and a closing date they choose.</p>
-    <p>Royal Groups Realty buys houses throughout <a href="/counties/gwinnett-county-ga">Gwinnett County</a>, as-is, for cash. This guide explains how that process works here, what it costs compared with listing, which situations it fits best, and what to watch out for with any cash buyer, including us.</p>
+        <div class="callout"><p>For a growing number of Gwinnett homeowners, the answer is a direct cash sale: no repairs, no showings, no financing contingency, and a closing date they choose.</p></div>
+<p>Royal Groups Realty buys houses throughout <a href="/counties/gwinnett-county-ga">Gwinnett County</a>, as-is, for cash. This guide explains how that process works here, what it costs compared with listing, which situations it fits best, and what to watch out for with any cash buyer, including us.</p>
   </div>
 </section>
 
@@ -347,10 +367,13 @@
   <div class="section-inner prose">
     <div class="section-label">Simple Process</div>
     <h2 class="section-title">How a Cash Sale Works, Step by Step</h2>
-    <p>The process at Royal Groups Realty is deliberately simple, and it is the same process we describe on every city and county guide on this site. First, tell us about the property. The address, the general condition, and the reason you are selling are enough to start, and it takes about five minutes by phone or through the form on this page. You do not need to clean, repair, or prepare anything before that conversation.</p>
-    <p>Second, we research the property against recent comparable sales in your specific part of Gwinnett County, not a countywide average. A home in Snellville and a home in Peachtree Corners do not share comparables, and an offer built on the wrong set of sales helps nobody. Within 24 hours, you receive a cash offer with the reasoning behind it. There is no obligation attached to receiving it.</p>
-    <p>Third, if you accept, you pick the closing date. Closings can happen in as little as 7 days when title is clear, and most Gwinnett sellers close in 7 to 28 days. If you need more time, to coordinate a move, settle an estate, or let a tenant&rsquo;s lease run to a natural point, the date can move out instead. The timeline bends around your situation rather than the other way around.</p>
-    <p>Fourth, the sale closes through a Georgia closing attorney, as Georgia law requires, and you are paid at closing. There are no agent commissions and no fees charged to you by us. The offer you accept is the amount the closing statement is built on, with any existing mortgage, tax, or lien payoffs handled through closing in the normal way, which we explain in full before you sign anything.</p>
+    <p>The process at Royal Groups Realty is deliberately simple, and it is the same process we describe on every city and county guide on this site.</p>
+    <div class="process-timeline">
+      <div class="process-step"><div class="process-num">1</div><div class="process-step-body"><h3>Tell Us About the Property</h3><p>First, tell us about the property. The address, the general condition, and the reason you are selling are enough to start, and it takes about five minutes by phone or through the form on this page. You do not need to clean, repair, or prepare anything before that conversation.</p></div></div>
+      <div class="process-step"><div class="process-num">2</div><div class="process-step-body"><h3>Get a Cash Offer in 24 Hours</h3><p>Second, we research the property against recent comparable sales in your specific part of Gwinnett County, not a countywide average. A home in Snellville and a home in Peachtree Corners do not share comparables, and an offer built on the wrong set of sales helps nobody. Within 24 hours, you receive a cash offer with the reasoning behind it. There is no obligation attached to receiving it.</p></div></div>
+      <div class="process-step"><div class="process-num">3</div><div class="process-step-body"><h3>Pick Your Closing Date</h3><p>Third, if you accept, you pick the closing date. Closings can happen in as little as 7 days when title is clear, and most Gwinnett sellers close in 7 to 28 days. If you need more time, to coordinate a move, settle an estate, or let a tenant&rsquo;s lease run to a natural point, the date can move out instead. The timeline bends around your situation rather than the other way around.</p></div></div>
+      <div class="process-step"><div class="process-num">4</div><div class="process-step-body"><h3>Close Through a Georgia Attorney</h3><p>Fourth, the sale closes through a Georgia closing attorney, as Georgia law requires, and you are paid at closing. There are no agent commissions and no fees charged to you by us. The offer you accept is the amount the closing statement is built on, with any existing mortgage, tax, or lien payoffs handled through closing in the normal way, which we explain in full before you sign anything.</p></div></div>
+    </div>
   </div>
 </section>
 
@@ -364,11 +387,27 @@
   </div>
 </section>
 
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">&#127968;</div><h3>Inherited Homes</h3><p>Once the estate has the authority to sell, a cash sale removes the repair, listing, and showing burden and gives every heir a single, clean number to divide.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#9200;</div><h3>Foreclosure Pressure</h3><p>A sale that closes before the auction date stops the process, pays the loan off through closing, and protects the seller&rsquo;s credit from a completed foreclosure.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#9878;</div><h3>Divorce</h3><p>A single cash closing converts the house into a number that can be split, on a date both parties can plan around.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#128273;</div><h3>Landlords &amp; Relocations</h3><p>We buy rental properties with tenants in place, and homes where a relocation start date, a new roof, or new systems make listing the wrong fit.</p></div>
+    </div>
+  </div>
+</section>
+
 <section class="section">
   <div class="section-inner prose">
     <div class="section-label">The Real Math</div>
     <h2 class="section-title">What Listing Really Costs, Compared Honestly</h2>
     <p>A fair comparison looks at net proceeds and certainty, not just the headline price. On a traditional Gwinnett sale, a seller typically pays agent commissions of around 6 percent of the sale price, closing costs, any repairs agreed before or after inspection, and the carrying costs of the home for every month the process takes. A higher gross price can produce a lower net than expected once those lines are added up, and the net is not known until late in the process.</p>
+    <table class="compare-table">
+      <tr><th></th><th>Traditional Listing</th><th>Cash Sale to Royal Groups Realty</th></tr>
+      <tr><td><strong>Commissions &amp; fees</strong></td><td><span class="cross">&#10007;</span> Around 6 percent, plus closing costs</td><td><span class="check">&#10003;</span> No agent commissions, no fees charged by us</td></tr>
+      <tr><td><strong>Repairs</strong></td><td><span class="cross">&#10007;</span> Repairs agreed before or after inspection</td><td><span class="check">&#10003;</span> Sold as-is, no repair bill</td></tr>
+      <tr><td><strong>Timeline</strong></td><td>Commonly 60 to 120 days, plus carrying costs</td><td><span class="check">&#10003;</span> As little as 7 days; most close in 7 to 28 days</td></tr>
+      <tr><td><strong>Certainty</strong></td><td>Net is not known until late in the process</td><td><span class="check">&#10003;</span> No financing contingency or showing process</td></tr>
+    </table>
     <p>A cash offer will usually be below what a fully renovated, patiently marketed home could achieve at its very best. We say that plainly, because it is true and because sellers deserve to hear it from us rather than discover it. Cash offers in this market commonly land in a range of roughly 70 to 85 percent of a home&rsquo;s after-repair value, depending on condition and the work required. What the seller receives in exchange is the removal of the repair bill, the commissions, the months of carrying costs, the showing process, and the risk that a buyer&rsquo;s financing collapses three weeks before closing.</p>
     <p>For a Gwinnett home that needs little work and a seller with no deadline, listing will often net more, and we will tell a seller that on the first call when the numbers say so. For a home that needs significant work, or a seller with a deadline the market will not respect, the cash net frequently lands close to the listing net, and sometimes ahead of it, with none of the out-of-pocket spending. The right way to decide is to put both nets on paper, for your house, and compare them. We are glad to do that math with you whether or not you sell to us.</p>
   </div>
@@ -379,7 +418,17 @@
     <div class="section-label">Where We Buy</div>
     <h2 class="section-title">Homes We Buy As-Is Across Gwinnett County</h2>
     <p>As-is means exactly what it says. We buy Gwinnett homes with roof and storm damage, foundation movement, mold and water damage, fire damage, code violations, open permits, and years of deferred maintenance. We buy hoarder homes discreetly, with no cleanup required before closing. We buy homes with delinquent property taxes and liens, which are resolved through the closing rather than paid out of pocket first. We buy manufactured homes where the seller owns the land. We buy vacant land and lots across the county as well.</p>
+    <div class="features-grid">
+      <div class="feature-card"><div class="feature-icon">&#127968;</div><h3>Damage &amp; Deferred Maintenance</h3><p>Roof and storm damage, foundation movement, mold and water damage, fire damage, code violations, open permits, and years of deferred maintenance.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#10003;</div><h3>No Cleanup Required</h3><p>We buy hoarder homes discreetly, with no cleanup required before closing.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#128184;</div><h3>Taxes &amp; Liens Handled at Closing</h3><p>Delinquent property taxes and liens are resolved through the closing rather than paid out of pocket first.</p></div>
+      <div class="feature-card"><div class="feature-icon">&#127795;</div><h3>Manufactured Homes &amp; Land</h3><p>We buy manufactured homes where the seller owns the land, plus vacant land and lots across the county.</p></div>
+    </div>
     <p>We buy throughout Gwinnett County, including Lawrenceville, Duluth, Norcross, Peachtree Corners, Snellville, Loganville, Grayson, Lilburn, Buford, Suwanee, Dacula, Sugar Hill, Berkeley Lake, and the unincorporated communities between them, across ZIP codes including 30043, 30044, 30045, 30046, 30017, 30024, 30096, 30097, 30071, 30084, 30092, 30038, 30039, 30052, 30078, 30019, and 30518. If your Gwinnett address is not on that list, call anyway. The list describes where we work most often, not a boundary.</p>
+  </div>
+</section>
+
+    <div class="pills"><span class="pill">Lawrenceville</span><span class="pill">Duluth</span><span class="pill">Norcross</span><span class="pill">Peachtree Corners</span><span class="pill">Snellville</span><span class="pill">Loganville</span><span class="pill">Grayson</span><span class="pill">Lilburn</span><span class="pill">Buford</span><span class="pill">Suwanee</span><span class="pill">Dacula</span><span class="pill">Sugar Hill</span><span class="pill">Berkeley Lake</span></div>
   </div>
 </section>
 
