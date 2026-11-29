@@ -973,6 +973,10 @@ def blog_sell_house_problem_tenants_landlord():
 def blog_sell_house_fast_marietta_ga():
     return render_template("blog/sell-house-fast-marietta-ga.html")
 
+@app.route("/blog/sell-house-fast-gwinnett-county-ga")
+def blog_sell_house_fast_gwinnett_county_ga():
+    return render_template("blog/sell-house-fast-gwinnett-county-ga.html")
+
 @app.route("/blog/sell-house-fast-fort-worth-tx")
 def blog_fort_worth():
     return render_template("blog/sell-house-fast-fort-worth-tx.html")
