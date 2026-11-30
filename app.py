@@ -4,9 +4,14 @@ import time
 import io
 import os
 import json
-from flask import Flask, render_template, request, jsonify, send_from_directory, redirect, abort, send_file
+from flask import Flask, render_template, request, jsonify, send_from_directory, redirect, abort, send_file, make_response
 
 app = Flask(__name__)
+
+def _noindex(html):
+    resp = make_response(html)
+    resp.headers["X-Robots-Tag"] = "noindex, nofollow, noarchive"
+    return resp
 
 # Public Firebase client key (same one the templates use client-side) — lets the
 # server fetch a deal's master photo for link-preview meta tags.
@@ -256,7 +261,7 @@ def sitemap():
 # Unlisted deal landing pages (no nav links, no sitemap — only reachable with the link)
 @app.route("/deals")
 def deals_index():
-    return render_template("deals_mobile.html" if is_mobile() else "deals.html")
+    return _noindex(render_template("deals_mobile.html" if is_mobile() else "deals.html"))
 
 RENTCAST_API_KEY = os.environ.get("RENTCAST_API_KEY", "")
 _RENT_CACHE_FILE = os.path.join(os.path.dirname(__file__), "rent_cache.json")
@@ -424,7 +429,7 @@ def get_all_deals():
 
 @app.route("/api/deals")
 def api_deals():
-    return jsonify(get_all_deals())
+    return _noindex(jsonify(get_all_deals()))
 
 @app.route("/api/deal/<key>")
 def api_deal(key):
@@ -608,7 +613,7 @@ def og_image(key):
 @app.route("/deals/<deal_id>")
 def deal_page(deal_id):
     tpl = "deal_mobile.html" if is_mobile() else "deal.html"
-    return render_template(tpl, deal_id=deal_id, **_og_for_deal(get_deal_by_id(deal_id)))
+    return _noindex(render_template(tpl, deal_id=deal_id, **_og_for_deal(get_deal_by_id(deal_id))))
 
 # Pretty deal URLs: royalgroupsrealty.com/63SVillaRd (slug from the street address).
 # Registered after every specific route so /about, /contact, /blog, etc. still win.
@@ -624,7 +629,7 @@ def deal_page_slug(slug):
     if deal is None and get_all_deals():
         abort(404)
     tpl = "deal_mobile.html" if is_mobile() else "deal.html"
-    return render_template(tpl, deal_slug=slug, **_og_for_deal(deal))
+    return _noindex(render_template(tpl, deal_slug=slug, **_og_for_deal(deal)))
 
 # Texas County Pages
 @app.route("/counties/cooke-county-tx")
