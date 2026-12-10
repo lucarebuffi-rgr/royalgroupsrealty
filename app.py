@@ -192,12 +192,12 @@ footer{margin-top:48px;font-family:Arial,sans-serif;font-size:12px;color:#7286ab
 <h1>RGR HQ</h1><div class="sub">Royal Groups Realty &middot; Command Center</div>
 <div id="greet"></div>
 <div class="grid">
-<a class="card" href="/txs&z"><div class="ico">&#129312;</div><div class="name">TX S&amp;Z</div><div class="desc">Texas stacked &amp; zombie leads CRM</div><div class="go">Enter &rarr;</div></a>
-<a class="card" href="/gas&z"><div class="ico">&#127809;</div><div class="name">GA S&amp;Z</div><div class="desc">Georgia stacked &amp; zombie leads CRM</div><div class="go">Enter &rarr;</div></a>
-<a class="card" href="/gap"><div class="ico">&#128220;</div><div class="name">GA P</div><div class="desc">Georgia probates CRM</div><div class="go">Enter &rarr;</div></a>
-<a class="card" href="https://jvwithluca.com/admin.html"><div class="ico">&#129309;</div><div class="name">JV Admin</div><div class="desc">JV deal intake &amp; underwriting pipeline</div><div class="go">Enter &rarr;</div></a>
-<a class="card" href="https://sign.royalgroupsrealty.com"><div class="ico">&#9997;&#65039;</div><div class="name">RoyalSign</div><div class="desc">Contracts &amp; e-signature dashboard</div><div class="go">Enter &rarr;</div></a>
-<a class="card" href="/dispohub"><div class="ico">&#128176;</div><div class="name">DispoHub</div><div class="desc">Buyer network &amp; dispositions</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="/txs&z" target="_blank" rel="noopener"><div class="ico">&#129312;</div><div class="name">TX S&amp;Z</div><div class="desc">Texas stacked &amp; zombie leads CRM</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="/gas&z" target="_blank" rel="noopener"><div class="ico">&#127809;</div><div class="name">GA S&amp;Z</div><div class="desc">Georgia stacked &amp; zombie leads CRM</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="/gap" target="_blank" rel="noopener"><div class="ico">&#128220;</div><div class="name">GA P</div><div class="desc">Georgia probates CRM</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="https://jvwithluca.com/admin.html" target="_blank" rel="noopener"><div class="ico">&#129309;</div><div class="name">JV Admin</div><div class="desc">JV deal intake &amp; underwriting pipeline</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="https://sign.royalgroupsrealty.com" target="_blank" rel="noopener"><div class="ico">&#9997;&#65039;</div><div class="name">RoyalSign</div><div class="desc">Contracts &amp; e-signature dashboard</div><div class="go">Enter &rarr;</div></a>
+<a class="card" href="/dispohub" target="_blank" rel="noopener"><div class="ico">&#128176;</div><div class="name">DispoHub</div><div class="desc">Buyer network &amp; dispositions</div><div class="go">Enter &rarr;</div></a>
 </div>
 <footer>PRIVATE &middot; TEAM ONLY</footer></div>
 <script>
