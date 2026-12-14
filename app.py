@@ -1059,6 +1059,14 @@ def blog_sell_house_fast_marietta_ga():
 def blog_sell_house_fast_gwinnett_county_ga():
     return render_template("blog/sell-house-fast-gwinnett-county-ga.html")
 
+@app.route("/blog/sell-house-fast-hall-county-ga")
+def blog_sell_house_fast_hall_county_ga():
+    return render_template("blog/sell-house-fast-hall-county-ga.html")
+
+@app.route("/blog/sell-house-fast-henry-county-ga")
+def blog_sell_house_fast_henry_county_ga():
+    return render_template("blog/sell-house-fast-henry-county-ga.html")
+
 @app.route("/blog/sell-house-fast-fort-worth-tx")
 def blog_fort_worth():
     return render_template("blog/sell-house-fast-fort-worth-tx.html")
