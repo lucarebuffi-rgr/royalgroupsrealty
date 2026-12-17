@@ -242,7 +242,7 @@ def privacy_policy_redirect():
 def home_redirect():
     return redirect("/", code=301)
 
-@app.route("/terms-of-service/")
+@app.route("/terms-of-service", strict_slashes=False)
 def terms_of_service_redirect():
     return redirect("/terms", code=301)
 
