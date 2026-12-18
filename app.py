@@ -327,6 +327,10 @@ def robots_txt():
     resp.headers["Content-Type"] = "text/plain; charset=utf-8"
     return resp
 
+@app.route("/llms.txt")
+def llms_txt():
+    return send_from_directory(app.static_folder, "llms.txt", mimetype="text/plain")
+
 @app.route("/sitemap.xml")
 def sitemap():
     return send_from_directory(".", "sitemap.xml")
